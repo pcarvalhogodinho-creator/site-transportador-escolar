@@ -1,0 +1,735 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #f5f0dc;
+  color: #1f1f1f;
+}
+
+/* HEADER */
+
+/* HEADER */
+
+header{
+
+  width:100%;
+  
+  background:#fff;
+  
+  }
+  
+  
+  /* MENU */
+  
+  .topo{
+  
+  display:flex;
+  
+  justify-content:space-between;
+  
+  align-items:center;
+  
+  padding:20px 6%;
+  
+  background-image: imagens;
+  
+  box-shadow:0 3px 15px rgba(0,0,0,.08);
+  
+  }
+  
+  .logo{
+  
+  display:flex;
+  
+  align-items:center;
+  
+  gap:15px;
+  
+  }
+  
+  .logo img{
+  
+  width:90px;
+  
+  }
+  
+  .logo h1{
+  
+  color:#35633d;
+  
+  }
+  
+  nav{
+  
+  display:flex;
+  
+  gap:25px;
+  
+  }
+  
+  nav a{
+  
+  text-decoration:none;
+  
+  color:#333;
+  
+  font-weight:bold;
+  
+  }
+  
+  .btn{
+  
+  background:#4f8f56;
+  
+  padding:12px 20px;
+  
+  border-radius:30px;
+  
+  color:white;
+  
+  text-decoration:none;
+  
+  }
+  
+  
+  /* BANNER */
+  
+  .header-banner {
+    width: 100%;
+    min-height: 620px;
+    background-image: linear-gradient(
+        rgba(0,0,0,0.25),
+        rgba(0,0,0,0.25)
+    ), url("imagens/van-banner.png");
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+/* Menu por cima do banner */
+
+.topo-menu {
+    width: 100%;
+    padding: 22px 6%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 10;
+    background: rgba(255,255,255,0.88);
+    backdrop-filter: blur(6px);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo img {
+    width: 70px;
+}
+
+.logo h1 {
+    color: #315c39;
+    font-size: 30px;
+}
+
+nav {
+    display: flex;
+    gap: 26px;
+}
+
+nav a {
+    color: #222;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: #4f8f56;
+}
+
+.btn-whatsapp {
+    background: #4f8f56;
+    color: white;
+    padding: 12px 24px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Texto dentro do banner, do lado direito */
+
+.texto-banner {
+    position: absolute;
+    top: 52%;
+    right: 7%;
+    transform: translateY(-50%);
+    max-width: 470px;
+    background: rgba(255,255,255,0.88);
+    padding: 35px;
+    border-radius: 25px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.18);
+}
+
+.texto-banner h2 {
+    color: #315c39;
+    font-size: 46px;
+    line-height: 1.1;
+    margin-bottom: 18px;
+}
+
+.texto-banner p {
+    color: #333;
+    font-size: 20px;
+    line-height: 1.5;
+}
+
+/* Diferenciais abaixo do banner */
+
+.diferenciais-linha {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 24px;
+    padding: 35px 6%;
+    background-color: ;
+    flex-wrap: wrap;
+}
+
+.diferencial {
+    width: 190px;
+    background: white;
+    border-radius: 20px;
+    padding: 22px 15px;
+    text-align: center;
+    box-shadow: 0 5px 16px rgba(0,0,0,0.08);
+}
+
+.diferencial img {
+    width: 62px;
+    height: 62px;
+    object-fit: contain;
+    margin-bottom: 12px;
+}
+
+.diferencial h3 {
+    color: #315c39;
+    font-size: 15px;
+    line-height: 1.3;
+}
+
+/* Responsivo */
+
+@media (max-width: 900px) {
+    .header-banner {
+        min-height: 560px;
+        background-position: center;
+    }
+
+    .topo-menu {
+        flex-direction: column;
+        position: relative;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .texto-banner {
+        position: absolute;
+        top: 60%;
+        right: 5%;
+        left: 5%;
+        max-width: none;
+        text-align: center;
+    }
+
+    .texto-banner h2 {
+        font-size: 34px;
+    }
+
+    .texto-banner p {
+        font-size: 18px;
+    }
+}
+
+@media (max-width: 600px) {
+    .header-banner {
+        min-height: 520px;
+    }
+
+    .logo h1 {
+        font-size: 24px;
+    }
+
+    nav a {
+        font-size: 14px;
+    }
+
+    .texto-banner {
+        padding: 25px;
+    }
+
+    .texto-banner h2 {
+        font-size: 28px;
+    }
+
+    .diferencial {
+        width: 100%;
+        max-width: 260px;
+    }
+}
+  
+  /* RESPONSIVO */
+  
+  @media(max-width:900px){
+  
+  .topo{
+  
+  flex-direction:column;
+  
+  gap:20px;
+  
+  }
+  
+  nav{
+  
+  flex-wrap:wrap;
+  
+  justify-content:center;
+  
+  }
+  
+  .banner-header{
+  
+  height:400px;
+  
+  }
+  
+  .texto-banner h2{
+  
+  font-size:32px;
+  
+  }
+  
+  .texto-banner p{
+  
+  font-size:18px;
+  
+  }
+  
+  }
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo img {
+  width: 75px;
+  height: auto;
+}
+
+.logo h1 {
+  color: #355f3b;
+  font-size: 28px;
+}
+
+nav {
+  display: flex;
+  gap: 24px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #4f8f56;
+}
+
+.btn {
+  background: #4f8f56;
+  color: white;
+  padding: 12px 22px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* BANNER + DIFERENCIAIS */
+
+.diferenciais {
+  padding: 40px 6%;
+  background: #e6eadb;
+}
+
+.banner-diferenciais {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 25px;
+  align-items: center;
+}
+
+.banner-diferenciais > img {
+  width: 100%;
+  border-radius: 25px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+.item,
+.card-diferencial {
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 18px;
+  text-align: center;
+  margin-bottom: 15px;
+  box-shadow: 0 5px 14px rgba(0,0,0,0.08);
+}
+
+.item img,
+.card-diferencial img {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+  margin-bottom: 10px;
+}
+
+.item h3,
+.card-diferencial h3 {
+  color: #365f3b;
+  font-size: 16px;
+}
+
+/* HERO */
+
+.hero {
+  min-height: 420px;
+  background: url("imagens/van-banner.png") center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.overlay {
+  background: rgba(0,0,0,0.45);
+  color: white;
+  width: 100%;
+  min-height: 420px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 30px;
+}
+
+.overlay h2 {
+  font-size: 48px;
+  margin-bottom: 15px;
+}
+
+.overlay p {
+  font-size: 22px;
+}
+
+/* SOBRE */
+
+.sobre {
+  padding: 80px 6%;
+}
+
+.titulo h2,
+.escolas h2,
+.rotas h2 {
+  text-align: center;
+  color: #355f3b;
+  font-size: 36px;
+  margin-bottom: 45px;
+}
+
+.sobre-box {
+  display: grid;
+  grid-template-columns: 380px 1fr;
+  gap: 40px;
+  align-items: center;
+  background: #dfe8d8;
+  padding: 40px;
+  border-radius: 25px;
+}
+
+.sobre-img img {
+  width: 100%;
+  border-radius: 20px;
+}
+
+.sobre-texto h3 {
+  font-size: 28px;
+  color: #355f3b;
+  margin-bottom: 15px;
+}
+
+.sobre-texto p {
+  font-size: 18px;
+  line-height: 1.7;
+  margin-bottom: 14px;
+}
+
+.sobre-texto h4 {
+  color: #4f8f56;
+  font-size: 20px;
+  margin-top: 20px;
+}
+
+/* ESCOLAS */
+
+.escolas {
+  padding: 80px 6%;
+  background: #b9c3a9;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+.card {
+  background: white;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+}
+
+.card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.card p {
+  padding: 18px;
+  text-align: center;
+  font-weight: bold;
+  color: #355f3b;
+}
+
+/* ROTAS */
+
+.rotas {
+  padding: 80px 6%;
+  background: #f5f0dc;
+}
+
+.rotas-grid {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 35px;
+  align-items: center;
+}
+
+.mapa img {
+  width: 100%;
+  border-radius: 20px;
+}
+
+.tabela {
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.linha {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 0;
+  border-bottom: 1px solid #ddd;
+  font-size: 18px;
+}
+
+.linha span:first-child {
+  font-weight: bold;
+  color: #355f3b;
+}
+
+/* CONTATO */
+
+.contato {
+  padding: 80px 6%;
+  background: #dfe8d8;
+}
+
+.contato-box {
+  display: grid;
+  grid-template-columns: 360px 1fr;
+  gap: 45px;
+  align-items: start;
+}
+
+.dados {
+  background: white;
+  padding: 25px;
+  border-radius: 22px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.dados img {
+  width: 100%;
+  border-radius: 18px;
+  margin-bottom: 20px;
+}
+
+.dados p {
+  margin-bottom: 12px;
+  font-size: 17px;
+}
+
+form {
+  background: white;
+  padding: 35px;
+  border-radius: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+form h2 {
+  color: #355f3b;
+  margin-bottom: 10px;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 15px;
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  font-size: 16px;
+}
+
+textarea {
+  min-height: 130px;
+  resize: vertical;
+}
+
+button {
+  background: #4f8f56;
+  color: white;
+  border: none;
+  padding: 15px;
+  border-radius: 25px;
+  font-size: 17px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #355f3b;
+}
+
+/* FOOTER */
+
+footer {
+  background: #355f3b;
+  color: white;
+  text-align: center;
+  padding: 30px;
+  font-size: 16px;
+}
+
+/* RESPONSIVO */
+
+@media (max-width: 1000px) {
+  header {
+    flex-direction: column;
+  }
+
+  nav {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .banner-diferenciais,
+  .sobre-box,
+  .rotas-grid,
+  .contato-box {
+    grid-template-columns: 1fr;
+  }
+
+  .cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .overlay h2 {
+    font-size: 36px;
+  }
+}
+
+@media (max-width: 600px) {
+  header {
+    padding: 15px;
+  }
+
+  .logo h1 {
+    font-size: 22px;
+  }
+
+  nav {
+    gap: 14px;
+  }
+
+  nav a {
+    font-size: 14px;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  .sobre,
+  .escolas,
+  .rotas,
+  .contato {
+    padding: 55px 5%;
+  }
+
+  .titulo h2,
+  .escolas h2,
+  .rotas h2 {
+    font-size: 28px;
+  }
+
+  .overlay h2 {
+    font-size: 30px;
+  }
+
+  .overlay p {
+    font-size: 18px;
+  }
+}
